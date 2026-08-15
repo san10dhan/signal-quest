@@ -1,0 +1,40 @@
+.welcome {
+  max-width: 600px;
+  margin: 100px auto;
+  padding: 40px;
+  text-align: center;
+  border: 1px solid #ddd;
+  border-radius: 16px;
+  background: #ffffff;
+}
+
+.welcome__icon {
+  font-size: 48px;
+}
+
+h1 {
+  margin: 16px 0 8px;
+  font-size: 36px;
+}
+
+p {
+  color: #555;
+}
+
+.description {
+  margin-bottom: 24px;
+}
+
+button {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
