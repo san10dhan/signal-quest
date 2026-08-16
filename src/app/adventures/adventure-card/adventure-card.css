@@ -1,0 +1,50 @@
+.card {
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  background: white;
+}
+
+.card__top {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.category,
+.difficulty {
+  padding: 4px 8px;
+  border-radius: 6px;
+  background: #eef2ff;
+  font-size: 13px;
+}
+
+h2 {
+  margin: 8px 0;
+}
+
+p {
+  color: #555;
+  line-height: 1.5;
+}
+
+.details {
+  display: flex;
+  gap: 16px;
+  margin: 16px 0;
+  color: #555;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1d4ed8;
+}

@@ -1,0 +1,33 @@
+<section class="list">
+  <header class="list__header">
+    <h2>Today's Adventures</h2>
+
+    <p>Choose something that matches your energy.</p>
+  </header>
+
+  <form class="filters" [formGroup]="filterForm">
+    <input type="search" formControlName="search" placeholder="Search adventures..." />
+
+    <select formControlName="energy">
+      <option value="all">Any energy</option>
+      <option value="low">Low energy</option>
+      <option value="medium">Medium energy</option>
+      <option value="high">High energy</option>
+    </select>
+
+    <select formControlName="difficulty">
+      <option value="all">Any difficulty</option>
+      <option value="easy">Easy</option>
+      <option value="medium">Medium</option>
+      <option value="hard">Hard</option>
+    </select>
+  </form>
+
+  <div class="cards">
+    @for (adventure of filteredAdventures(); track adventure.id) {
+      <app-adventure-card [adventure]="adventure" (start)="onAdventureStarted(adventure.id)" />
+    } @empty {
+      <p class="empty">No adventures found.</p>
+    }
+  </div>
+</section>

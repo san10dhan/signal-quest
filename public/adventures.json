@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "title": "Sketch Something Around You",
+    "description": "Take five minutes and sketch something you can see right now.",
+    "category": "creative",
+    "duration": 5,
+    "energy": "low",
+    "difficulty": "easy"
+  },
+  {
+    "id": 2,
+    "title": "Take a Mindful Walk",
+    "description": "Walk for ten minutes and pay attention to the sounds around you.",
+    "category": "mindful",
+    "duration": 10,
+    "energy": "medium",
+    "difficulty": "easy"
+  },
+  {
+    "id": 3,
+    "title": "Learn Something New",
+    "description": "Spend fifteen minutes learning about a topic you know little about.",
+    "category": "learning",
+    "duration": 15,
+    "energy": "medium",
+    "difficulty": "medium"
+  },
+  {
+    "id": 4,
+    "title": "Quick Movement Challenge",
+    "description": "Do a short movement session to get your body energized.",
+    "category": "physical",
+    "duration": 10,
+    "energy": "high",
+    "difficulty": "medium"
+  },
+  {
+    "id": 5,
+    "title": "Write Three Ideas",
+    "description": "Write down three ideas for something you would like to create.",
+    "category": "creative",
+    "duration": 8,
+    "energy": "low",
+    "difficulty": "easy"
+  }
+]

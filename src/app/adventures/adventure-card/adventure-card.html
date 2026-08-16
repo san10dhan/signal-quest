@@ -1,0 +1,24 @@
+<article class="card">
+  <div class="card__top">
+    <span class="category">
+      {{ adventure().category }}
+    </span>
+
+    <span class="difficulty" [appDifficulty]="adventure().difficulty">
+      {{ adventure().difficulty }}
+    </span>
+  </div>
+
+  <h2>{{ adventure().title }}</h2>
+
+  <p>
+    {{ adventure().description }}
+  </p>
+
+  <div class="details">
+    <span>⏱ {{ adventure().duration | duration }}</span>
+    <span>⚡ {{ adventure().energy }}</span>
+  </div>
+
+  <button type="button" (click)="onStart()">Start Adventure</button>
+</article>
